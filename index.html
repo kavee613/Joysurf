@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joy Surf · Surf lessons and retreats</title>
+<meta name="description" content="Joy Surf: surf lessons, surf-skate, retreats and good vibes in Mirissa and Weligama, Sri Lanka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#F5EDE0;--foam:#FFFCF6;--ink:#0E3B43;--teal:#1D6F74;--coral:#E8704E;--coral-dk:#CC5A3A;--sun:#F2B84B;--muted:#4F6B70;--line:rgba(14,59,67,.14);--display:"Bricolage Grotesque",Arial,sans-serif;--body:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+.eyebrow{font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-dk);margin-bottom:14px}
+h1,h2,h3{font-family:var(--display);line-height:1.02;letter-spacing:-.02em}h2{font-size:clamp(38px,5vw,60px);font-weight:800}h3{font-size:24px}
+.lead{font-size:18px;color:var(--muted);max-width:56ch}section{padding:104px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:700 16px/1 var(--body);padding:16px 24px;border-radius:999px;border:2px solid var(--coral);background:var(--coral);color:#fff;text-decoration:none}
+.btn:hover{background:var(--coral-dk)}.btn.ghost{background:transparent;border-color:#fff}.btn.ghost:hover{background:#fff;color:var(--ink)}
+.link{font-weight:700;color:var(--teal);text-decoration:none;border-bottom:2px solid var(--sun)}
+header{position:fixed;inset:0 0 auto 0;z-index:50}header.solid{background:var(--foam);box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-decoration:none;color:#fff;font-family:var(--display);font-weight:800;font-size:22px}
+.logo{height:50px;width:auto}.brand .loc{font:700 10px var(--body);letter-spacing:.14em;text-transform:uppercase}
+header.solid .brand{color:var(--ink)}header .l-dark{display:none}header.solid .l-light{display:none}header.solid .l-dark{display:block}
+.menu{display:flex;align-items:center;gap:30px}.menu a{font-weight:500;font-size:16px;text-decoration:none;color:#fff}
+header.solid .menu a{color:var(--ink)}.menu .btn{padding:12px 20px;color:#fff}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}.burger span{display:block;width:24px;height:2px;background:#fff;margin:6px auto}header.solid .burger span{background:var(--ink)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 96px;background:var(--ink)}
+.hero .bg,.closing .bg{position:absolute;inset:0}.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,67,.35),rgba(14,59,67,.1) 35%,rgba(14,59,67,.82))}
+.hero .wrap{position:relative;z-index:1}.hero h1{font-size:clamp(56px,9vw,128px);font-weight:800;max-width:14ch;line-height:.92}
+.hero h1 .h1-sub{display:block;font-size:.42em;line-height:1.1;margin-top:18px}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:44ch;margin:26px 0 40px}.ctas{display:flex;flex-wrap:wrap;gap:14px}.ctas .btn{min-width:200px}
+.welcome,.prices{background:var(--foam)}.split{display:grid;grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}
+.vals{margin-top:44px;border-top:1px solid var(--line)}.vals div{display:flex;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.vals strong{font-family:var(--display);font-size:28px;min-width:150px;color:var(--teal)}.vals span{color:var(--muted)}
+.photo{aspect-ratio:4/5;border-radius:28px;overflow:hidden}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:28px}.card{flex:0 0 calc((100% - 56px)/3);background:var(--foam);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
+.card .img{aspect-ratio:4/3}.card .body{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}.card p{color:var(--muted);font-size:15px}.card .link{margin-top:auto;align-self:flex-start}
+.strip{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:240px 240px;gap:16px}.strip div{border-radius:20px;overflow:hidden}.strip div:first-child{grid-row:span 2}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-top:20px}.why-grid div{padding:40px 36px 0 0}.why-grid div+div{padding-left:36px;border-left:1px solid var(--line)}.why-grid p{color:var(--muted)}
+.tabs{display:inline-flex;flex-wrap:nowrap;max-width:100%;gap:6px;padding:6px;background:var(--sand);border:1px solid var(--line);border-radius:999px;margin-bottom:32px}
+.tab{font:700 16px var(--body);padding:14px 30px;white-space:nowrap;border-radius:999px;border:0;background:transparent;cursor:pointer}.tab[aria-selected="true"]{background:var(--coral);color:#fff}
+.tabs.sub .tab{padding:12px 24px;font-size:15px}.price-list{max-width:760px}
+.row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.row small{display:block;color:var(--muted);font-size:14px}.row b{font-family:var(--display);font-size:22px;white-space:nowrap;color:var(--coral-dk)}
+.closing{position:relative;padding:150px 0;color:#fff;text-align:center;overflow:hidden;background:var(--ink)}.closing .bg::after{content:"";position:absolute;inset:0;background:rgba(14,59,67,.6)}.closing .wrap{position:relative;z-index:1}.closing h2{font-size:clamp(52px,8vw,112px)}.closing p{margin:22px auto 36px;font-size:20px}
+footer{background:var(--sand);padding:64px 0 40px;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}.foot nav{display:flex;gap:24px;flex-wrap:wrap}.foot nav a{text-decoration:none;font-weight:500}
+.foot-contact{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.foot-contact span{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-dk);font-weight:700}
+.copy{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:980px){.menu{position:fixed;inset:84px 0 auto 0;background:var(--foam);flex-direction:column;align-items:stretch;padding:12px 20px 24px;transform:translateY(-120%);transition:.3s}.menu.open{transform:none}.menu a{color:var(--ink);padding:16px 0;border-bottom:1px solid var(--line)}.burger{display:block}.split{grid-template-columns:1fr;gap:48px}.card{flex-basis:calc((100% - 28px)/2)}.why-grid{grid-template-columns:1fr}.why-grid div,.why-grid div+div{padding:32px 0;border-left:0;border-bottom:1px solid var(--line)}.strip{grid-template-columns:1fr 1fr;grid-template-rows:260px 200px 200px}.strip div:first-child{grid-row:auto;grid-column:1/-1}}
+@media(max-width:640px){.tab{padding:12px 18px;font-size:15px}.tabs.sub .tab{padding:12px 20px}section{padding:72px 0}.card{flex-basis:100%}.vals div{flex-direction:column;gap:4px}.ctas .btn{width:100%}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap nav">
+<a class="brand" href="#top"><img class="logo l-light" src="logo-light.png" alt="Joy Surf" onerror="this.outerHTML='<span>JOY SURF</span>'"><img class="logo l-dark" src="logo-dark.png" alt="Joy Surf" onerror="this.outerHTML='<span>JOY SURF</span>'"><span class="loc">Mirissa · Weligama</span></a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="menu" id="menu"><a href="#top">Home</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#pricing">Pricing</a><a href="#welcome">About</a><a class="btn" href="https://wa.me/94765253693" target="_blank" rel="noopener">Book now</a></nav>
+</div></header>
+<main>
+<div class="hero"><div class="bg"><img fetchpriority="high" src="https://images.pexels.com/photos/15925764/pexels-photo-15925764.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Surfer riding a wave at sunset"></div>
+<div class="wrap"><h1>No Bad Days.<span class="h1-sub">Just Salt, Sun &amp; JoySurf</span></h1><p>Surf lessons, surf-skate sessions and retreats with a friendly crew who want you to have fun in the water.</p>
+<div class="ctas"><a class="btn" href="https://wa.me/94765253693?text=Hi%20Joy%20Surf!%20I%20want%20to%20book%20a%20surf%20lesson" target="_blank" rel="noopener">Book surf lessons</a><a class="btn ghost" href="https://wa.me/94765253693?text=Hi%20Joy%20Surf!%20I%20want%20to%20book%20surf%20skating" target="_blank" rel="noopener">Book surf skating</a><a class="btn ghost" href="https://wa.me/94765253693?text=Hi%20Joy%20Surf!%20I%20want%20to%20book%20a%20retreat" target="_blank" rel="noopener">Book a retreat</a></div></div></div>
+
+<section class="welcome" id="welcome"><div class="wrap split"><div>
+<p class="eyebrow">Welcome</p><h2>Welcome to Joy Surf.</h2>
+<p class="lead" style="margin-top:22px">We run surf lessons for every level. With professional surf coach K3, practice will take you from zero to hero. Our mission is simple: keep it fun, keep it safe, and keep it friendly — only joy, not stress. Everyone leaves with a smile, real progress, and a few new friends. No bad days!</p>
+<div class="vals"><div><strong>Fun</strong><span>Sessions built around laughing, falling off and getting back on.</span></div><div><strong>Safety</strong><span>Small groups, clear briefings and an instructor in the water with you.</span></div><div><strong>Community</strong><span>A professional surf instructor, and your friends will always be there to cheer you up!</span></div></div>
+</div><div class="photo"><img loading="lazy" src="https://images.pexels.com/photos/19756565/pexels-photo-19756565.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Student learning to surf"></div></div></section>
+
+<section id="services"><div class="wrap">
+<div class="head"><div><p class="eyebrow">What we offer</p><h2>Our services</h2></div><p class="lead">From your first lesson to a week away, everything you need to surf better and enjoy the ocean.</p></div>
+<div class="cards" id="cards"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="strip">
+<div><img loading="lazy" src="https://images.pexels.com/photos/35637889/pexels-photo-35637889.jpeg?auto=compress&cs=tinysrgb&w=1200" alt=""></div>
+<div><img loading="lazy" src="https://images.pexels.com/photos/7938855/pexels-photo-7938855.jpeg?auto=compress&cs=tinysrgb&w=1200" alt=""></div>
+<div><img loading="lazy" src="https://images.pexels.com/photos/38942920/pexels-photo-38942920.jpeg?auto=compress&cs=tinysrgb&w=1200" alt=""></div>
+<div><img loading="lazy" src="https://images.pexels.com/photos/13763517/pexels-photo-13763517.jpeg?auto=compress&cs=tinysrgb&w=1200" alt=""></div>
+<div><img loading="lazy" src="https://images.pexels.com/photos/20664104/pexels-photo-20664104.jpeg?auto=compress&cs=tinysrgb&w=1200" alt=""></div>
+</div></div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap"><p class="eyebrow">Why surf with us?</p><h2>Real experience, real place.</h2>
+<div class="why-grid">
+<div><h3>Experienced coaching</h3><p>Five years of teaching means clear, calm instruction that fits your level, whether you are standing for the first time or chasing a bigger wave.</p></div>
+<div><h3>Authentic Sri Lanka</h3><p>We take you to the breaks the locals love, then to a warm lunch, a sunset walk or a village market. Surfing is only part of the day.</p></div>
+<div><h3>A fun crowd</h3><p>Everyone is welcome, and the vibe is relaxed. Come alone, bring a friend or join a group. You will leave with new people to surf with.</p></div>
+</div></div></section>
+
+<section class="prices" id="pricing"><div class="wrap">
+<div class="head"><div><p class="eyebrow">Pricing</p><h2>Simple prices.</h2></div><p class="lead">Lessons, packages and extras, all in one place. Pick what suits your trip.</p></div>
+<div class="tabs" role="tablist"><button class="tab" role="tab" aria-controls="p-lessons" aria-selected="true">Lessons</button><button class="tab" role="tab" aria-controls="p-packages" aria-selected="false">Packages</button><button class="tab" role="tab" aria-controls="p-extras" aria-selected="false">Extras</button></div>
+
+<div id="p-lessons" role="tabpanel">
+<div class="tabs sub" role="tablist"><button class="tab" role="tab" aria-controls="p-ls-beg" aria-selected="true">Beginner</button><button class="tab" role="tab" aria-controls="p-ls-int" aria-selected="false">Intermediate</button></div>
+<div class="price-list" id="p-ls-beg"><div class="row"><span>Single lesson<small>Group of up to 3 people, 1 hour 30 min</small></span><b>LKR 10,000</b></div><div class="row"><span>Private lesson<small>One-on-one coaching, 1 hour 30 min</small></span><b>LKR 12,000</b></div></div>
+<div class="price-list" id="p-ls-int" hidden><div class="row"><span>Single lesson<small>Group of up to 3 people, 2 hours</small></span><b>LKR 16,000</b></div><div class="row"><span>Private lesson<small>One-on-one coaching, 2 hours</small></span><b>LKR 18,000</b></div></div>
+</div>
+
+<div id="p-packages" role="tabpanel" hidden>
+<div class="tabs sub" role="tablist"><button class="tab" role="tab" aria-controls="p-pk-beg" aria-selected="true">Beginner</button><button class="tab" role="tab" aria-controls="p-pk-int" aria-selected="false">Intermediate</button></div>
+<div class="price-list" id="p-pk-beg"><div class="row"><span>3 lessons package<small>3% discount</small></span><b>LKR 29,100</b></div><div class="row"><span>5 lessons package<small>5% discount</small></span><b>LKR 47,500</b></div></div>
+<div class="price-list" id="p-pk-int" hidden><div class="row"><span>3 lessons package<small>3% discount</small></span><b>LKR 46,560</b></div><div class="row"><span>5 lessons package<small>5% discount</small></span><b>LKR 76,000</b></div><div class="row"><span>7 lessons package<small>10% discount</small></span><b>LKR 100,800</b></div></div>
+</div>
+
+<div class="price-list" id="p-extras" role="tabpanel" hidden>
+<div class="row"><span>Video analysis<small>Filmed session with a review</small></span><b>LKR 10,000</b></div>
+<div class="row"><span>Professional photography<small>Edited photo set from your session</small></span><b>LKR 6,000</b></div>
+</div>
+</div></section>
+
+<section class="closing"><div class="bg"><img loading="lazy" src="https://images.pexels.com/photos/11677391/pexels-photo-11677391.jpeg?auto=compress&cs=tinysrgb&w=1600" alt=""></div>
+<div class="wrap"><h2>See you in the water.</h2><p>Bring sunscreen, bring a friend, and leave the rest to us.</p><a class="btn" href="https://wa.me/94765253693" target="_blank" rel="noopener">Book your session</a></div></section>
+</main>
+
+<footer><div class="wrap"><div class="foot">
+<div><a class="brand" href="#top" style="color:var(--ink)"><img class="logo" src="logo-dark.png" alt="Joy Surf" onerror="this.outerHTML='<span>JOY SURF</span>'"></a><p style="margin-top:18px;color:var(--muted)">Joy Surf: surf lessons, surf-skate and retreats. Good vibes only.</p></div>
+<nav><a href="#services">Services</a><a href="#why">Why us</a><a href="#pricing">Pricing</a><a href="#welcome">About</a><a href="https://wa.me/94765253693" target="_blank" rel="noopener">Contact</a></nav></div>
+<div class="foot-contact"><div><span>WhatsApp</span><a href="https://wa.me/94765253693" target="_blank" rel="noopener">+94 76 525 3693</a></div>
+<div><span>Instagram</span><a href="https://www.instagram.com/joysurf.k3" target="_blank" rel="noopener">@joysurf.k3</a></div></div>
+<div class="copy">© <span id="yr"></span> Joy Surf. All rights reserved.</div></div></footer>
+
+<script>
+const services=[
+["Lessons","Private and group lessons for beginners and improvers, on the sandy beaches of Weligama.","6299950"],
+["Video analysis","We film your surfing and walk you through it frame by frame, so you know exactly what to fix next.","35383157"],
+["Video sessions","Action shots and short clips of your session, so you can show the wave you caught to everyone back home.","16387480"],
+["Surf skate","Carve, pump and balance on a surf-skate first. It is the best way to feel the rhythm of a wave.","1549196"],
+["Retreats","Multi-day surf retreats with coaching, yoga, a comfy place to stay and a few excursions along the coast.","9615257"]];
+document.getElementById('cards').innerHTML=services.map(s=>`<article class="card"><div class="img"><img loading="lazy" src="https://images.pexels.com/photos/${s[2]}/pexels-photo-${s[2]}.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="${s[0]}"></div><div class="body"><h3>${s[0]}</h3><p>${s[1]}</p><a class="link" href="https://wa.me/94765253693?text=${encodeURIComponent('Hi Joy Surf! I want to know more about '+s[0])}" target="_blank" rel="noopener">Read more</a></div></article>`).join('');
+
+const header=document.querySelector('header');
+const onScroll=()=>header.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+document.querySelectorAll('[role="tablist"]').forEach(list=>{
+ const tabs=[...list.querySelectorAll(':scope > [role="tab"]')];
+ tabs.forEach(t=>t.onclick=()=>tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on}));
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
