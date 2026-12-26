@@ -128,9 +128,9 @@ const services=[
 ["Lessons","Private and group lessons for beginners and improvers, on the sandy beaches of Weligama.","6299950"],
 ["Video analysis","We film your surfing and walk you through it frame by frame, so you know exactly what to fix next.","35383157"],
 ["Video sessions","Action shots and short clips of your session, so you can show the wave you caught to everyone back home.","16387480"],
-["Surf skate","Carve, pump and balance on a surf-skate first. It is the best way to feel the rhythm of a wave.","1549196"],
+["Surf skate","Carve, pump and balance on a surf-skate first. It is the best way to feel the rhythm of a wave.","03-services-4-surf-skate.jpg"],
 ["Retreats","Multi-day surf retreats with coaching, yoga, a comfy place to stay and a few excursions along the coast.","9615257"]];
-document.getElementById('cards').innerHTML=services.map(s=>`<article class="card"><div class="img"><img loading="lazy" src="https://images.pexels.com/photos/${s[2]}/pexels-photo-${s[2]}.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="${s[0]}"></div><div class="body"><h3>${s[0]}</h3><p>${s[1]}</p><a class="link" href="https://wa.me/94765253693?text=${encodeURIComponent('Hi Joy Surf! I want to know more about '+s[0])}" target="_blank" rel="noopener">Read more</a></div></article>`).join('');
+document.getElementById('cards').innerHTML=services.map(s=>`<article class="card"><div class="img"><img loading="lazy" src="${s[2].includes('.jpg')?s[2]:`https://images.pexels.com/photos/${s[2]}/pexels-photo-${s[2]}.jpeg?auto=compress&cs=tinysrgb&w=1200`}" alt="${s[0]}"></div><div class="body"><h3>${s[0]}</h3><p>${s[1]}</p><a class="link" href="https://wa.me/94765253693?text=${encodeURIComponent('Hi Joy Surf! I want to know more about '+s[0])}" target="_blank" rel="noopener">Read more</a></div></article>`).join('');
 
 const header=document.querySelector('header');
 const onScroll=()=>header.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
