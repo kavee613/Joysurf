@@ -43,7 +43,7 @@ header.solid .menu a{color:var(--ink)}.menu .btn{padding:12px 20px;color:#fff}
 .strip{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:240px 240px;gap:16px}.strip div{border-radius:20px;overflow:hidden}.strip div:first-child{grid-row:span 2}
 .why-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-top:20px}.why-grid div{padding:40px 36px 0 0}.why-grid div+div{padding-left:36px;border-left:1px solid var(--line)}.why-grid p{color:var(--muted)}
 .tabs{display:inline-flex;flex-wrap:nowrap;max-width:100%;gap:6px;padding:6px;background:var(--sand);border:1px solid var(--line);border-radius:999px;margin-bottom:32px}
-.tab{font:700 16px var(--body);padding:14px 30px;border-radius:999px;border:0;background:transparent;cursor:pointerwhite-space:nowrap;}.tab[aria-selected="true"]{background:var(--coral);color:#fff}
+.tab{font:700 16px var(--body);padding:14px 30px;border-radius:999px;border:0;background:transparent;cursor:pointer}.tab[aria-selected="true"]{background:var(--coral);color:#fff}
 .tabs.sub .tab{padding:12px 24px;font-size:15px}.price-list{max-width:760px}
 .row{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}.row small{display:block;color:var(--muted);font-size:14px}.row b{font-family:var(--display);font-size:22px;white-space:nowrap;color:var(--coral-dk)}
 .closing{position:relative;padding:150px 0;color:#fff;text-align:center;overflow:hidden;background:var(--ink)}.closing .bg::after{content:"";position:absolute;inset:0;background:rgba(14,59,67,.6)}.closing .wrap{position:relative;z-index:1}.closing h2{font-size:clamp(52px,8vw,112px)}.closing p{margin:22px auto 36px;font-size:20px}
@@ -51,7 +51,7 @@ footer{background:var(--sand);padding:64px 0 40px;border-top:1px solid var(--lin
 .foot-contact{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.foot-contact span{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-dk);font-weight:700}
 .copy{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 @media(max-width:980px){.menu{position:fixed;inset:84px 0 auto 0;background:var(--foam);flex-direction:column;align-items:stretch;padding:12px 20px 24px;transform:translateY(-120%);transition:.3s}.menu.open{transform:none}.menu a{color:var(--ink);padding:16px 0;border-bottom:1px solid var(--line)}.burger{display:block}.split{grid-template-columns:1fr;gap:48px}.card{flex-basis:calc((100% - 28px)/2)}.why-grid{grid-template-columns:1fr}.why-grid div,.why-grid div+div{padding:32px 0;border-left:0;border-bottom:1px solid var(--line)}.strip{grid-template-columns:1fr 1fr;grid-template-rows:260px 200px 200px}.strip div:first-child{grid-row:auto;grid-column:1/-1}}
-@media(max-width:640px){.tabs{gap:4px;padding:4px}.tab{padding:10px 14px;font-size:14px}section{padding:72px 0}.card{flex-basis:100%}.vals div{flex-direction:column;gap:4px}.ctas .btn{width:100%}}
+@media(max-width:640px){.tabs{gap:4px;padding:4px}.tab{padding:10px 14px;font-size:14px;white-space:nowrap}section{padding:72px 0}.card{flex-basis:100%}.vals div{flex-direction:column;gap:4px}.ctas .btn{width:100%}}
 </style>
 </head>
 <body>
@@ -69,7 +69,7 @@ footer{background:var(--sand);padding:64px 0 40px;border-top:1px solid var(--lin
 <p class="eyebrow">Welcome</p><h2>Welcome to Joy Surf.</h2>
 <p class="lead" style="margin-top:22px">We run surf lessons for every level. With professional surf coach K3, practice will take you from zero to hero. Our mission is simple: keep it fun, keep it safe, and keep it friendly — only joy, not stress. Everyone leaves with a smile, real progress, and a few new friends. No bad days!</p>
 <div class="vals"><div><strong>Fun</strong><span>Sessions built around laughing, falling off and getting back on.</span></div><div><strong>Safety</strong><span>Small groups, clear briefings and an instructor in the water with you.</span></div><div><strong>Community</strong><span>A professional surf instructor, and your friends will always be there to cheer you up!</span></div></div>
-</div><div class="photo"><img loading="lazy" src="https://images.pexels.com/photos/19756565/pexels-photo-19756565.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Student learning to surf"></div></div></section>
+</div><div class="photo"><img loading="lazy" src="02-welcome-1.jpg" alt="Student learning to surf"></div></div></section>
 
 <section id="services"><div class="wrap">
 <div class="head"><div><p class="eyebrow">What we offer</p><h2>Our services</h2></div><p class="lead">From your first lesson to a week away, everything you need to surf better and enjoy the ocean.</p></div>
